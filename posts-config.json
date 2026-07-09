@@ -1,0 +1,171 @@
+{
+  "blogs": [
+    {
+      "id": "curiosity-to-first-principles",
+      "title": "FROM CURIOSITY TO FIRST-PRINCIPLES AI ENGINEERING",
+      "url": "Posts/curiosity-to-first-principles.html",
+      "date": "2026-07-01",
+      "dateDisplay": "Chapter I · Topic 1",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Evolution",
+      "page": 0
+    },
+    {
+      "id": "building-foundations",
+      "title": "BUILDING THE FOUNDATIONS OF MODERN AI",
+      "url": "Posts/building-foundations.html",
+      "date": "2026-06-25",
+      "dateDisplay": "Chapter I · Topic 2",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Evolution",
+      "page": 0
+    },
+    {
+      "id": "engineering-from-scratch",
+      "title": "ENGINEERING INTELLIGENCE FROM SCRATCH",
+      "url": "Posts/engineering-from-scratch.html",
+      "date": "2026-06-20",
+      "dateDisplay": "Chapter I · Topic 3",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Evolution",
+      "page": 0
+    },
+    {
+      "id": "engineering-mindset",
+      "title": "DEVELOPING AN ENGINEERING MINDSET",
+      "url": "Posts/engineering-mindset.html",
+      "date": "2026-06-15",
+      "dateDisplay": "Chapter I · Topic 4",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Evolution",
+      "page": 0
+    },
+    {
+      "id": "next-gen-ai",
+      "title": "TOWARDS NEXT-GENERATION AI SYSTEMS",
+      "url": "Posts/next-gen-ai.html",
+      "date": "2026-06-10",
+      "dateDisplay": "Chapter I · Topic 5",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Evolution",
+      "page": 0
+    },
+    {
+      "id": "mapie-open-source",
+      "title": "OPEN SOURCE — MAPIE (scikit-learn-contrib)",
+      "url": "Posts/mapie-open-source.html",
+      "date": "2026-06-05",
+      "dateDisplay": "Chapter II · Topic 1",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Engineer",
+      "page": 1
+    },
+    {
+      "id": "hindcare-medtech",
+      "title": "HINDCARE MEDTECH — OUTSTANDING INTERNSHIP",
+      "url": "Posts/hindcare-medtech.html",
+      "date": "2026-06-01",
+      "dateDisplay": "Chapter II · Topic 2",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Engineer",
+      "page": 1
+    },
+    {
+      "id": "google-cloud-genai",
+      "title": "GOOGLE CLOUD GENERATIVE AI",
+      "url": "Posts/google-cloud-genai.html",
+      "date": "2026-05-25",
+      "dateDisplay": "Chapter II · Topic 3",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Engineer",
+      "page": 1
+    },
+    {
+      "id": "open-source-community",
+      "title": "OPEN SOURCE & COMMUNITY",
+      "url": "Posts/open-source-community.html",
+      "date": "2026-05-20",
+      "dateDisplay": "Chapter II · Topic 4",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Engineer",
+      "page": 1
+    },
+    {
+      "id": "continuous-learning",
+      "title": "CONTINUOUS LEARNING",
+      "url": "Posts/continuous-learning.html",
+      "date": "2026-05-15",
+      "dateDisplay": "Chapter II · Topic 5",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Engineer",
+      "page": 1
+    },
+    {
+      "id": "gpt-from-scratch",
+      "title": "GPT FROM SCRATCH",
+      "url": "Posts/gpt-from-scratch.html",
+      "date": "2026-05-10",
+      "dateDisplay": "Chapter III · Topic 1",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Journey Continues",
+      "page": 2
+    },
+    {
+      "id": "aria",
+      "title": "ARIA — Adaptive Reflective Intelligence Architecture",
+      "url": "Posts/aria.html",
+      "date": "2026-05-05",
+      "dateDisplay": "Chapter III · Topic 2",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Journey Continues",
+      "page": 2
+    },
+    {
+      "id": "offline-ai-os",
+      "title": "Offline-AI-OS — The Local Multi-Agent Workspace",
+      "url": "Posts/offline-ai-os.html",
+      "date": "2026-05-01",
+      "dateDisplay": "Chapter III · Topic 3",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Journey Continues",
+      "page": 2
+    },
+    {
+      "id": "ai-sdr-revenue",
+      "title": "AI-SDR Revenue Intelligence",
+      "url": "Posts/ai-sdr-revenue.html",
+      "date": "2026-04-25",
+      "dateDisplay": "Chapter III · Topic 4",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Journey Continues",
+      "page": 2
+    },
+    {
+      "id": "the-road-ahead",
+      "title": "The Road Ahead",
+      "url": "Posts/the-road-ahead.html",
+      "date": "2026-04-20",
+      "dateDisplay": "Chapter III · Topic 5",
+      "image": "images/sarthak-avatar.jpeg",
+      "category": "The Journey Continues",
+      "page": 2
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 0,
+      "url": "index.html",
+      "title": "CHAPTER I — THE EVOLUTION"
+    },
+    {
+      "pageNumber": 1,
+      "url": "Pages/page_01.html",
+      "title": "CHAPTER II — THE ENGINEER"
+    },
+    {
+      "pageNumber": 2,
+      "url": "Pages/page_02.html",
+      "title": "CHAPTER III — THE JOURNEY CONTINUES"
+    }
+  ]
+}

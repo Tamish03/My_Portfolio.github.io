@@ -1,0 +1,637 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   SARTHAK BHIDE — Portfolio Custom Design System
+   Premium dark-mode glassmorphic engineering aesthetic
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* ── Google Fonts ── */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;1,700&family=Raleway:wght@400;600;800;900&family=Source+Sans+Pro:wght@300;400;600&display=swap');
+
+/* ── Design Tokens ── */
+:root {
+  --primary-dark: #0D1117;
+  --primary-surface: #161B22;
+  --primary-border: #30363D;
+  --accent-teal: #00D4AA;
+  --accent-blue: #4A90D9;
+  --accent-purple: #7B68EE;
+  --accent-gold: #C8A951;
+  --text-primary: #E6EDF3;
+  --text-secondary: #8B949E;
+  --text-muted: #484F58;
+  --glow-teal: rgba(0, 212, 170, 0.15);
+  --glow-blue: rgba(74, 144, 217, 0.15);
+  --font-heading: 'Raleway', sans-serif;
+  --font-body: 'Source Sans Pro', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-signature: 'Playfair Display', serif;
+}
+
+/* ── Section 1: Global Body & Typography ── */
+body {
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+/* ── Section 2: Avatar / Logo — Gold Glow Circle ── */
+.author img,
+#menu img {
+  border-radius: 50%;
+  border: 2px solid var(--accent-gold);
+  box-shadow: 0 0 15px rgba(200, 169, 81, 0.35);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.author img:hover,
+#menu img:hover {
+  box-shadow: 0 0 25px rgba(200, 169, 81, 0.55);
+  transform: scale(1.05);
+}
+
+/* ── Section 3: Hero Banner Overlay ── */
+.image.featured img {
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.image.featured:hover img {
+  transform: scale(1.02);
+  filter: brightness(1.05);
+}
+
+/* ── Section 4: Terminal/Code Block Styling ── */
+.terminal-block {
+  background: var(--primary-dark);
+  border: 1px solid var(--primary-border);
+  border-radius: 12px;
+  padding: 0;
+  margin: 2rem 0;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  font-family: var(--font-mono);
+}
+
+.terminal-block .terminal-header {
+  background: var(--primary-surface);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--primary-border);
+}
+
+.terminal-block .terminal-header .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.terminal-block .terminal-header .dot.red {
+  background: #FF5F56;
+}
+
+.terminal-block .terminal-header .dot.yellow {
+  background: #FFBD2E;
+}
+
+.terminal-block .terminal-header .dot.green {
+  background: #27C93F;
+}
+
+.terminal-block .terminal-header .terminal-title {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  margin-left: 12px;
+  font-family: var(--font-mono);
+}
+
+.terminal-block .terminal-body {
+  padding: 20px 24px;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  line-height: 1.8;
+  overflow-x: auto;
+}
+
+.terminal-block .terminal-body .line {
+  display: flex;
+  gap: 16px;
+  padding: 2px 0;
+}
+
+.terminal-block .terminal-body .line-number {
+  color: var(--text-muted);
+  min-width: 30px;
+  text-align: right;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.terminal-block .terminal-body .line-content {
+  color: var(--text-primary);
+  word-wrap: break-word;
+}
+
+.terminal-block .terminal-body .comment {
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.terminal-block .terminal-body .keyword {
+  color: var(--accent-teal);
+  font-weight: 500;
+}
+
+.terminal-block .terminal-body .string {
+  color: var(--accent-gold);
+}
+
+.terminal-block .terminal-body .section-header {
+  color: var(--accent-blue);
+  font-weight: 700;
+  border-bottom: 1px solid var(--primary-border);
+  padding-bottom: 4px;
+  margin-top: 8px;
+}
+
+/* ── Section 5: Flipbook / PDF Container ── */
+.flipbook-container {
+  background: var(--primary-surface);
+  border: 1px solid var(--primary-border);
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 2rem 0;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+  transition: box-shadow 0.3s ease;
+}
+
+.flipbook-container:hover {
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+}
+
+.flipbook-header {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary-surface));
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--primary-border);
+}
+
+.flipbook-header .flipbook-title {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+.flipbook-header .flipbook-badge {
+  background: linear-gradient(135deg, var(--accent-teal), var(--accent-blue));
+  color: #fff;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.flipbook-frame {
+  width: 100%;
+  height: 600px;
+  border: none;
+  display: block;
+  background: #111;
+}
+
+@media screen and (max-width: 980px) {
+  .flipbook-frame {
+    height: 450px;
+  }
+}
+
+@media screen and (max-width: 736px) {
+  .flipbook-frame {
+    height: 350px;
+  }
+}
+
+/* ── Section 6: Infographic Container ── */
+.infographic-container {
+  margin: 2rem 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  border: 1px solid var(--primary-border);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.infographic-container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
+}
+
+.infographic-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ── Section 7: Achievements Page Styling ── */
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  margin: 2rem 0;
+}
+
+.achievement-card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 24px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.achievement-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--accent-teal), var(--accent-blue));
+  border-radius: 4px 0 0 4px;
+}
+
+.achievement-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.achievement-card .achievement-number {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 2rem;
+  background: linear-gradient(135deg, var(--accent-teal), var(--accent-blue));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 8px;
+}
+
+.achievement-card .achievement-title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.achievement-card .achievement-desc {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Three Pillars */
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 2rem 0;
+}
+
+@media screen and (max-width: 980px) {
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pillar-card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 28px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pillar-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+}
+
+.pillar-card .pillar-icon {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.pillar-card .pillar-title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+.pillar-card ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.pillar-card ul li {
+  padding: 6px 0;
+  color: #555;
+  font-size: 0.9rem;
+  position: relative;
+  padding-left: 18px;
+}
+
+.pillar-card ul li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--accent-teal);
+  font-weight: bold;
+}
+
+/* Defining Milestone Blockquote */
+.milestone-blockquote {
+  background: linear-gradient(135deg, #fdf6e8, #fef9ef);
+  border-left: 4px solid var(--accent-gold);
+  border-radius: 0 12px 12px 0;
+  padding: 28px 32px;
+  margin: 2rem 0;
+  font-family: var(--font-signature);
+  font-style: italic;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+}
+
+.milestone-blockquote .milestone-label {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-style: normal;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent-gold);
+  margin-bottom: 12px;
+  display: block;
+}
+
+/* ── Section 8: Post Page Article Styling ── */
+.post-article-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.post-article-content h2 {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  letter-spacing: -0.5px;
+}
+
+.post-article-content .post-meta-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0 24px;
+}
+
+.post-article-content .post-meta-tags .tag {
+  background: #f0f0f0;
+  color: #555;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ── Section 9: Honourable Mentions ── */
+.honourable-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin: 2rem 0;
+}
+
+.honourable-item {
+  background: #f8f9fa;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  padding: 18px 20px;
+  font-size: 0.95rem;
+  color: #444;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.honourable-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.honourable-item .honourable-icon {
+  color: var(--accent-purple);
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* ── Section 10: Category Tags on Cards ── */
+.category-tag {
+  background: linear-gradient(135deg, var(--glow-teal), var(--glow-blue)) !important;
+  color: #333 !important;
+  font-weight: 600 !important;
+  border: 1px solid rgba(0, 212, 170, 0.2);
+}
+
+/* ── Section 11: Signature Footer Block ── */
+.signature-block {
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 2rem;
+  border-top: 1px solid #e8e8e8;
+}
+
+.signature-block .signature-text {
+  font-family: var(--font-signature);
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--accent-gold);
+}
+
+.signature-block .signature-name {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #666;
+  margin-top: 8px;
+}
+
+/* ── Section 12: Content Section Dividers ── */
+.content-section {
+  margin: 2.5rem 0;
+}
+
+.content-section .section-title {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 1.3rem;
+  color: #222;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--accent-teal);
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+.content-section p {
+  line-height: 1.8;
+  color: #444;
+}
+
+.content-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.content-section ul li {
+  padding: 8px 0;
+  padding-left: 20px;
+  position: relative;
+  color: #444;
+  line-height: 1.6;
+}
+
+.content-section ul li::before {
+  content: '›';
+  position: absolute;
+  left: 0;
+  color: var(--accent-teal);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* ── Section 13: Back to Chapter Navigation ── */
+.back-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  color: #555;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-bottom: 2rem;
+}
+
+.back-nav:hover {
+  background: var(--glow-teal);
+  border-color: var(--accent-teal);
+  color: #222;
+  transform: translateX(-4px);
+}
+
+
+
+/* ==========================================================
+   WIDER MAIN CONTENT
+   ========================================================== */
+
+#wrapper{
+    max-width: 1800px !important;
+}
+
+#main{
+    width: calc(100% - 24em) !important;
+}
+
+#sidebar{
+    width: 24em !important;
+}
+
+/* Large screens */
+@media screen and (min-width: 1280px){
+
+    #wrapper{
+        max-width: 1900px !important;
+    }
+
+    #main{
+        width: calc(100% - 22em) !important;
+    }
+
+    #sidebar{
+        width: 22em !important;
+    }
+
+}
+
+/* ==========================================================
+   HERO BANNER — CAPPED HEIGHT, PROFESSIONAL SIZE (v3)
+   ========================================================== */
+
+.post > .image.featured,
+.post > a.image.featured {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    overflow: hidden !important;
+    background: none !important;
+    margin: 0 0 2rem 0 !important;
+    padding: 0 !important;
+    border-radius: 18px;
+}
+
+.post > .image.featured img,
+.post > a.image.featured img {
+    display: block !important;
+    width: 100% !important;
+    height: 380px !important;
+    max-height: 380px !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.18);
+}
+
+@media screen and (max-width: 980px) {
+    .post > .image.featured img,
+    .post > a.image.featured img {
+        height: 260px !important;
+        max-height: 260px !important;
+    }
+}
+
+@media screen and (max-width: 736px) {
+    .post > .image.featured img,
+    .post > a.image.featured img {
+        height: 200px !important;
+        max-height: 200px !important;
+    }
+}
